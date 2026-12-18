@@ -32,4 +32,10 @@ Bang user(id, name)
 ## Website
 https://de03-ch5z.onrender.com
 
+##
+Push lên nhánh main:
+git add .
+git commit -m "Văn bản thuần túy"
+git push origin main
+
 ## Version 2.0
